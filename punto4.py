@@ -15,3 +15,4 @@ def imprimir_numeros_positivos(lista):
 # Imprimir la lista generada y llamar a la función
 print("Lista generada:", numeros)
 imprimir_numeros_positivos(numeros)
+print("la cantidad de numeros positivoss es:", len(numeros))
